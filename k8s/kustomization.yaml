@@ -1,0 +1,30 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: booking-tickets
+
+resources:
+  - namespace.yaml
+  - postgres-pvc.yaml
+  - postgres-deployment.yaml
+  - postgres-service.yaml
+  - user-svc-configmap.yaml
+  - user-svc-deployment.yaml
+  - user-svc-service.yaml
+  - api-gateway-configmap.yaml
+  - api-gateway-deployment.yaml
+  - api-gateway-service.yaml
+  - ingress.yaml
+
+commonLabels:
+  app.kubernetes.io/name: booking-tickets-system
+  app.kubernetes.io/version: v1.0.0
+  app.kubernetes.io/part-of: booking-tickets
+
+images:
+  - name: api-gateway
+    newTag: latest
+  - name: user-svc
+    newTag: latest
+  - name: postgres
+    newTag: 15-alpine 

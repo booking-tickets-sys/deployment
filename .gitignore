@@ -1,0 +1,113 @@
+# Deployment-specific ignores
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+*.env
+secrets/
+*.secret
+*.key
+*.pem
+*.crt
+
+# Logs
+*.log
+logs/
+log/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+docker-compose.*.yml
+!docker-compose.yml
+
+# Kubernetes
+*.kubeconfig
+kubeconfig
+.kube/
+
+# Build artifacts
+dist/
+build/
+bin/
+*.tar.gz
+*.zip
+
+# Test artifacts
+test-results/
+coverage/
+*.test
+*.out
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Local development files
+local/
+dev/
+development/
+
+# Scripts that might contain sensitive data
+scripts/local/
+scripts/dev/
+
+# Documentation builds
+docs/build/
+site/
+
+# Node modules (if any frontend tools are used)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python (if any Python scripts are used)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Terraform (if used for infrastructure)
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# Helm (if used)
+charts/*/charts/
+charts/*/requirements.lock
+
+# Local configuration overrides
+config/local/
+config/dev/ 
